@@ -36,4 +36,4 @@ Require at least two independent sources for a location/identity, or one authori
 
 ## References
 
-[INDEX.md](INDEX.md) for routes and the full catalog. [Verification/ethics](verification-and-ethics.md), [tools](tools-mcp.md), [triage](triage-reference.md). Load one to four matching sections only.
+[INDEX.md](INDEX.md) for routes and the full catalog. [Verification/ethics](verification-and-ethics.md), [tools](tools-mcp.md), [triage](triage-reference.md), [personal learnings](personal-learnings.md). Load one to four matching sections only.

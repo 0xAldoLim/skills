@@ -31,7 +31,7 @@ Start modern parser/runtime cases with [modern-playbook.md](modern-playbook.md);
 - [network-advanced.md](network-advanced.md) — Packet Interval Timing-Based Encoding (EHAX 2026); NTLMv2 Hash Cracking from PCAP (Pragyan 2026); TCP Flag Covert Channel (BearCatCTF 2026); 13 further searchable sections
 - [network.md](network.md) — tcpdump Quick Reference; TLS/SSL Decryption via Keylog File; Wireshark Basics; 18 further searchable sections
 - [peripheral-capture.md](peripheral-capture.md) — USB HID Mouse/Pen Drawing Recovery (EHAX 2026); USB HID Keyboard Capture Decoding (EKOPARTY CTF 2016); USB Keyboard LED Morse Code Exfiltration (BITSCTF 2017); 3 further searchable sections
-- [personal-learnings.md](personal-learnings.md) — Local Learnings Appended 2026-04-19; Local Learnings Appended 2026-04-23; Local Learnings Appended 2026-04-24; 5 further searchable sections
+- [personal-learnings.md](personal-learnings.md) — Local Learnings Appended 2026-04-19; Local Learnings Appended 2026-04-23; Local Learnings Appended 2026-04-24; 6 further searchable sections
 - [signals-and-hardware.md](signals-and-hardware.md) — VGA Signal Decoding; HDMI TMDS Decoding; DisplayPort 8b/10b + LFSR Decoding; 13 further searchable sections
 - [steganography.md](steganography.md) — Quick Tools; Binary Border Steganography; Multi-Layer PDF Steganography (Pragyan 2026); 13 further searchable sections
 - [stego-advanced-2.md](stego-advanced-2.md) — Video Frame Accumulation for Hidden Image (ASIS CTF Finals 2013); Reversed Audio Hidden Message (ASIS CTF Finals 2013); Video Frame Averaging for Hidden Content (SECCON 2015); 9 further searchable sections

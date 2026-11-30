@@ -40,7 +40,7 @@ Start modern parser/runtime cases with [modern-playbook.md](modern-playbook.md);
 - [kernel.md](kernel.md) — Environment Setup and Recon; Useful Kernel Structures for Heap Spray; Kernel Stack Overflow and Canary Leak; 8 further searchable sections
 - [modern-playbook.md](modern-playbook.md) — Safe Rust compiler lifetime bug becomes UAF; One payload interpreted by two child binaries; Patched eBPF rotate range unsoundness; 3 further searchable sections
 - [overflow-basics.md](overflow-basics.md) — Stack Buffer Overflow; Struct Pointer Overwrite (Heap Menu Challenges); Signed Integer Bypass (Negative Quantity); 14 further searchable sections
-- [personal-learnings.md](personal-learnings.md) — Local Learnings Appended 2026-04-19
+- [personal-learnings.md](personal-learnings.md) — Local Learnings Appended 2026-04-19; Local Learnings Appended 2026-11-30 (Curtin CTF 2026 team writeup review)
 - [rop-advanced.md](rop-advanced.md) — Double Stack Pivot to BSS via leave;ret (Midnightflag 2026); SROP with UTF-8 Payload Constraints (DiceCTF 2026); Seccomp Bypass; 15 further searchable sections
 - [rop-and-shellcode.md](rop-and-shellcode.md) — ROP Chain Building; ret2csu — __libc_csu_init Gadgets (Crypto-Cat); Bad Character Bypass via XOR Encoding in ROP (Crypto-Cat); 10 further searchable sections
 - [sandbox-escape.md](sandbox-escape.md) — Python Sandbox Escape; VM Exploitation (Custom Bytecode); FUSE/CUSE Character Device Exploitation; 4 further searchable sections

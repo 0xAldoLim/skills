@@ -25,6 +25,7 @@ Start modern parser/runtime cases with [modern-playbook.md](modern-playbook.md);
 - [llm-attacks.md](llm-attacks.md) — Prompt Injection (Foundational); LLM Jailbreaking (Foundational); Token Smuggling (Foundational); 2 further searchable sections
 - [model-attacks.md](model-attacks.md) — Model loading prerequisite; ML Model Weight Perturbation Negation (DiceCTF 2026); ML Model Inversion via Gradient Descent (BSidesSF 2025); 4 further searchable sections
 - [modern-playbook.md](modern-playbook.md) — Indirect nickname injection reaches a tool; Agent tool injection chains into backend SQL; Weights encode integer characters; 2 further searchable sections
+- [personal-learnings.md](personal-learnings.md) — Local Learnings Appended 2026-11-30 (Curtin CTF 2026 team writeup review)
 - [triage-reference.md](triage-reference.md) — Model loading prerequisite; Quick Start Commands; Model Weight Analysis; 4 further searchable sections
 
 ## Cross-category pivots

@@ -39,7 +39,7 @@ Start modern parser/runtime cases with [modern-playbook.md](modern-playbook.md);
 - [patterns-ctf.md](patterns-ctf.md) — Hidden Emulator Opcodes + LD_PRELOAD Key Extraction (0xFun 2026); Spectre-RSB SPN Cipher — Static Parameter Extraction (0xFun 2026); Image XOR Mask Recovery via Smoothness (VuwCTF 2025); 15 further searchable sections
 - [patterns-runtime.md](patterns-runtime.md) — Malware Anti-Analysis Bypass via Patching; Multi-Stage Shellcode Loaders; Timing Side-Channel Attack; 4 further searchable sections
 - [patterns.md](patterns.md) — Custom VM Reversing; Anti-Debugging Techniques; Nanomites; 14 further searchable sections
-- [personal-learnings.md](personal-learnings.md) — Local Learnings Appended 2026-04-19
+- [personal-learnings.md](personal-learnings.md) — Local Learnings Appended 2026-04-19; Local Learnings Appended 2026-11-30 (Curtin CTF 2026 team writeup review)
 - [platforms-hardware.md](platforms-hardware.md) — HD44780 LCD Controller GPIO Reconstruction (32C3 2015); RISC-V (Advanced); ARM64/AArch64 Reversing and Exploitation; 6 further searchable sections
 - [platforms.md](platforms.md) — macOS / iOS Reversing; Embedded / IoT Firmware RE; Kernel Driver Reversing; 7 further searchable sections
 - [radare2-r2pipe.md](radare2-r2pipe.md) — When to script radare2; Batch mode without an interactive shell; Patching bytes with wx in batch mode; 6 further searchable sections

@@ -38,4 +38,4 @@ Verify with the challenge classifier/checker, a reproduced forward pass, a held-
 
 ## References
 
-[INDEX.md](INDEX.md) for routes and the full catalog. [Triage](triage-reference.md), [agent security](agent-security.md), [modern cases](modern-playbook.md). Load one to four matching sections only.
+[INDEX.md](INDEX.md) for routes and the full catalog. [Triage](triage-reference.md), [agent security](agent-security.md), [modern cases](modern-playbook.md), [personal learnings](personal-learnings.md). Load one to four matching sections only.

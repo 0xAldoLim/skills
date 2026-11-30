@@ -22,6 +22,7 @@ Start modern parser/runtime cases with [modern-playbook.md](modern-playbook.md);
 
 - [geolocation-and-media.md](geolocation-and-media.md) — Image Analysis; Reverse Image Search; Companion-Photo and Vehicle-ID Correlation; 17 further searchable sections
 - [modern-playbook.md](modern-playbook.md) — Video frame reveals a public URL; Regional sighting map beats generic image search; Unlisted collaboration exposed by public activity; 3 further searchable sections
+- [personal-learnings.md](personal-learnings.md) — Local Learnings Appended 2026-11-30 (Curtin CTF 2026 team writeup review)
 - [social-media.md](social-media.md) — Twitter/X Account Tracking; Tumblr Investigation; BlueSky Advanced Search; 9 further searchable sections
 - [tools-mcp.md](tools-mcp.md) — Setup; Rendered-Page Reading & Screenshots; Reverse-Image & Map Search Flows; 2 further searchable sections
 - [triage-reference.md](triage-reference.md) — Quick Start Commands; String Identification; Twitter/X Account Tracking; 21 further searchable sections

@@ -33,7 +33,7 @@ Start modern parser/runtime cases with [modern-playbook.md](modern-playbook.md);
 - [games-and-vms.md](games-and-vms.md) — WASM Game Exploitation via Patching; Roblox Place File Reversing; PyInstaller Extraction; 9 further searchable sections
 - [linux-privesc.md](linux-privesc.md) — Sudo Wildcard Parameter Injection via fnmatch (Dump HTB); Crafted Pcap for /etc/sudoers.d (Dump HTB); Monit confcheck Process Command-Line Injection (Zero HTB); 14 further searchable sections
 - [modern-playbook.md](modern-playbook.md) — Split ZIP parsers follow a symlink volume; Read-budgeted filesystem walk; Round-robin file chunk interleave; 3 further searchable sections
-- [personal-learnings.md](personal-learnings.md) — Local Learnings Appended 2026-04-23; Local Learnings Appended 2026-04-24; Local Learnings Appended 2026-04-24; 3 further searchable sections
+- [personal-learnings.md](personal-learnings.md) — Local Learnings Appended 2026-04-23; Local Learnings Appended 2026-04-24; Local Learnings Appended 2026-04-24; 4 further searchable sections
 - [pyjails.md](pyjails.md) — Identifying Jail Type; Systematic Enumeration; Oracle-Based Challenges; 20 further searchable sections
 - [rf-sdr.md](rf-sdr.md) — IQ File Formats; Analysis Pipeline; QAM-16 Demodulation with Carrier + Timing Recovery; 2 further searchable sections
 - [strange-formats.md](strange-formats.md) — First pass; Transformation inference; Invented languages and esolangs; 5 further searchable sections

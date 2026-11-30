@@ -36,7 +36,7 @@ Start modern parser/runtime cases with [modern-playbook.md](modern-playbook.md);
 - [modern-ciphers-4.md](modern-ciphers-4.md) — ChaCha20-Poly1305 Nonce Reuse — Forbidden Attack over $2^{130}-5$ (RFC 8439, picoCTF 2025); Partitioning-Oracle / Key-Committing AEAD & Ciphertext Splitting via Lattice; Sponge Construction Generality — SHA-3 / Keccak / Ascon / Gimli / Sparkle; 1 further searchable sections
 - [modern-ciphers.md](modern-ciphers.md) — AES-CFB-8 Static IV State Forging; ECB Pattern Leakage on Images; Padding Oracle Attack; 20 further searchable sections
 - [modern-playbook.md](modern-playbook.md) — CBC decrypt used as encryption; RSA conversion overflow threshold oracle; Kyber decryption hash with sparse chosen messages; 4 further searchable sections
-- [personal-learnings.md](personal-learnings.md) — Local Learnings Appended 2026-04-19
+- [personal-learnings.md](personal-learnings.md) — Local Learnings Appended 2026-04-19; Local Learnings Appended 2026-11-30 (Curtin CTF 2026 team writeup review)
 - [post-quantum.md](post-quantum.md) — ML-KEM / Kyber implementation oracle; LWE and module lattices; NTRU and related constructions; 1 further searchable sections
 - [prng-attacks.md](prng-attacks.md) — Mersenne Twister Seed Recovery from Subset Sum (Tokyo Westerns 2017); MT19937 State Recovery via Constraint Propagation (HITCON 2017); Rule 86 Cellular Automaton PRNG Reversal via Z3 (Insomni'hack 2018); 7 further searchable sections
 - [prng.md](prng.md) — Mersenne Twister (MT19937) State Recovery; MT State Recovery from random.random() Floats via GF(2) Matrix (PHD CTF Quals 2012); Time-Based Seed Attacks; 12 further searchable sections
