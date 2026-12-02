@@ -1,11 +1,11 @@
-# Reviewed pwntools payload templates
+# pwntools payload templates
 
 These files are reference templates adapted from
 [`ljagiello/ctf-skills`](https://github.com/ljagiello/ctf-skills) commit
 `e79be2925d1612e8a97070d6201e300286672370` (MIT). They are not executed
 automatically and they are not a substitute for analyzing the target.
 
-## Safety contract
+## Using them safely
 
 - Use them only against an **authorized local challenge instance** or the exact
   assigned remote endpoint. Never point `HOST`/`REMOTE` at CTFd, scoreboards,
