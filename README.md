@@ -1,6 +1,8 @@
-# 0xAldoLim CTF skills
+# CTF Agent Skills
 
-Standalone CTF knowledge and solving workflows for AI coding agents. The repository implements the [Agent Skills](https://agentskills.io) `SKILL.md` format and works with OpenCode, Codex CLI, Claude Code and other compatible harnesses. It does not require PRESTIGE, Docker, a model gateway or an orchestration framework.
+CTF solving workflows for AI coding agents. Point Claude Code, Codex CLI or OpenCode at a challenge and these skills teach it how a CTF player works: identify the category, try the cheapest useful test first, avoid fake flags and planted instructions, and verify the flag before reporting it.
+
+The repository implements the [Agent Skills](https://agentskills.io) `SKILL.md` format and works with OpenCode, Codex CLI, Claude Code and other compatible harnesses. It does not require PRESTIGE, Docker, a model gateway or an orchestration framework.
 
 The design goal is practical: recognize the challenge class, load only the relevant technique, run the cheapest discriminating experiment, and verify the flag independently. Large technique catalogs stay in lazy reference files.
 
@@ -186,7 +188,7 @@ The default tests are offline. They cover skill metadata, links, routing, prompt
 - [Tools](docs/TOOLS.md), [learning](docs/LEARNING.md)
 - [Research](docs/RESEARCH.md) and [source ledger](knowledge/research-frameworks.json)
 - [Audit](docs/AUDIT.md), [token budget](docs/TOKEN_BUDGET.md), [evaluation](docs/EVALUATION.md)
-- [Upstream integration](docs/UPSTREAM_SKILLS.md) and [implementation report](docs/OVERHAUL_REPORT.md)
+- [Upstream integration](docs/UPSTREAM_SKILLS.md)
 
 ## Contributing
 
